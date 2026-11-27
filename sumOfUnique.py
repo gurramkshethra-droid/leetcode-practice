@@ -4,6 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        #unique sum 
         d={}
         s=0
         for i in range(len(nums)):
